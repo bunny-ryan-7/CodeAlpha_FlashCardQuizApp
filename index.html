@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Flashcard Quiz App</h1>
+
+    <!-- Flashcard Display -->
+    <div class="flashcard-container">
+      <div class="flashcard" id="flashcard">
+        <div class="front">
+          <div class="label">Question</div>
+          <div class="text" id="question-text">No cards yet. Add one below!</div>
+        </div>
+
+        <div class="back">
+          <div class="label">Answer</div>
+          <div class="text" id="answer-text"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prev-btn">Previous</button>
+      <button id="show-answer-btn">Show Answer</button>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <!-- Card Manager -->
+    <div class="card-manager">
+      <h2>Add / Edit Flashcards</h2>
+
+      <label>
+        Question
+        <textarea id="question-input" rows="2" placeholder="Enter the question"></textarea>
+      </label>
+
+      <label>
+        Answer
+        <textarea id="answer-input" rows="2" placeholder="Enter the answer"></textarea>
+      </label>
+
+      <div class="manager-buttons">
+        <button id="add-btn">Add New Card</button>
+        <button id="save-edit-btn" class="hidden">Save Changes</button>
+        <button id="cancel-edit-btn" class="hidden btn-secondary">Cancel Edit</button>
+      </div>
+    </div>
+
+    <!-- Edit / Delete buttons -->
+    <div class="bottom-controls">
+      <button id="edit-btn" class="btn-secondary">Edit Current Card</button>
+      <button id="delete-btn" class="btn-danger">Delete Current Card</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
